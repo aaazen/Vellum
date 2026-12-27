@@ -1,0 +1,14 @@
+{
+  "decision": "accepted",
+  "reviewer": "main_agent_visual_review",
+  "evidence": [
+    "vellum.preview.png",
+    "vellum.png",
+    "layers/01-background.svg",
+    "layers/02-main-action-outline.svg",
+    "layers/03-main-action-fill.svg",
+    "layers/04-interior-detail.svg",
+    "layers/05-motion-marks.svg"
+  ],
+  "notes": "Inspected full-size 1024px rounded preview, unrounded 1024px source canvas, individual flat SVG layers, and downscaled 128px/64px/24px renders across light, Zotero-blue, and dark backgrounds. Silhouette reads immediately as an open two-page Vellum folio with uniform near-black backing contour, single flat warm coral inset fill, clean central spine divider, and evenly spaced upper-left rounded attention capsules. All four foreground SVG layers passed geometry-audit with zero warnings."
+}

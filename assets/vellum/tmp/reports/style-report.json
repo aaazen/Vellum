@@ -1,0 +1,132 @@
+{
+  "mode": "icon-spec-authoring",
+  "layout": "delivery",
+  "spec": "/Volumes/ExternalArchive/Archive/Mac/Item/vellum/assets/vellum/tmp/work/spec.json",
+  "work_spec": "tmp/work/spec.json",
+  "name": "Vellum",
+  "canvas": 1024,
+  "target_platforms": [
+    "macOS"
+  ],
+  "deliverable_type": "source-package",
+  "source_reference": "original semantic design in outlined-friendly-action-mark style for Vellum Zotero bilingual paper translator",
+  "brief": "Friendly flat outlined action mark for Vellum, an academic bilingual paper translation plugin for Zotero. A crisp tilted open two-page vellum folio with a heavy rounded near-black filled contour, one saturated warm coral interior fill, one opaque near-black central page-spine crease dividing the bilingual spread, and three short rounded near-black attention marks in the upper-left on a solid warm off-white field.",
+  "renderer": "@resvg/resvg-js",
+  "generated_files": [
+    "vellum.preview.svg",
+    "vellum.preview.png",
+    "vellum.svg",
+    "vellum.png",
+    "layers/01-background.svg",
+    "layers/02-main-action-outline.svg",
+    "layers/03-main-action-fill.svg",
+    "layers/04-interior-detail.svg",
+    "layers/05-motion-marks.svg",
+    "tmp/README.md",
+    "tmp/reports/style-report.json",
+    "tmp/reports/package-verification.json",
+    "tmp/reports/reference-diff.png",
+    "tmp/reports/reference-overlay.png",
+    "tmp/reports/reference-side-by-side.png",
+    "tmp/reports/visual-review.json"
+  ],
+  "generated_directories": [
+    "tmp/reports",
+    "layers",
+    "tmp"
+  ],
+  "preview_svg": "vellum.preview.svg",
+  "preview_png": "vellum.preview.png",
+  "app_svg": "vellum.svg",
+  "app_png": "vellum.png",
+  "layers": [
+    "layers/01-background.svg",
+    "layers/02-main-action-outline.svg",
+    "layers/03-main-action-fill.svg",
+    "layers/04-interior-detail.svg",
+    "layers/05-motion-marks.svg"
+  ],
+  "apple_adapter": null,
+  "preview_background_layers": [
+    {
+      "layer": "background",
+      "source_layer": "layers/01-background.svg",
+      "role": "preview-only-simple-fill"
+    }
+  ],
+  "icon_composer_layer_decisions": [],
+  "background_mode": "spec",
+  "semantic_review": {
+    "status": "exact-enough",
+    "identity_risk": "low",
+    "basis": "original low-risk semantic SVG concept authored directly for Vellum in the outlined-friendly-action-mark direction",
+    "route": "semantic-svg",
+    "notes": "Authored as clean bottom-to-top opaque filled SVG paths with no strokes, gradients, filters, shadows, or PNG fallbacks."
+  },
+  "source_analysis": {
+    "fidelity_target": "preserve a cheerful flat outlined open-folio action mark with thick uniform near-black contour, single saturated coral fill, central bilingual spine divider, and three upper-left attention marks on a warm off-white field",
+    "identity_risk": "low",
+    "route": "semantic-svg",
+    "must_preserve": [
+      "full-square warm off-white solid background reaching all edges",
+      "heavy rounded near-black filled backing contour of the tilted open two-page folio",
+      "single saturated flat coral interior fill",
+      "single opaque near-black central spine crease dividing left and right facing pages",
+      "three separate short rounded near-black attention marks in the upper-left"
+    ],
+    "must_not_add": [
+      "gradients, shadows, bevels, glow, blur, or texture",
+      "thin stroked outlines, text, faces, sticker borders, or UI detail",
+      "black corners, floating cards, or rounded mask inside source layers"
+    ],
+    "components": [
+      {
+        "id": "main-action-outline",
+        "layer": "main action outline",
+        "format": "svg",
+        "spec_constraints": [
+          "single filled near-black backing silhouette path",
+          "uniform rounded contour with no stroke or material effects"
+        ]
+      },
+      {
+        "id": "main-action-fill",
+        "layer": "main action fill",
+        "format": "svg",
+        "spec_constraints": [
+          "single flat saturated coral filled inset path",
+          "uniform inset margin inside backing silhouette"
+        ]
+      },
+      {
+        "id": "interior-detail",
+        "layer": "interior detail",
+        "format": "svg",
+        "spec_constraints": [
+          "single opaque near-black central spine path",
+          "anchored cleanly into top and bottom backing contour"
+        ]
+      },
+      {
+        "id": "motion-marks",
+        "layer": "motion marks",
+        "format": "svg",
+        "spec_constraints": [
+          "three separate opaque near-black rounded capsule paths in the upper-left",
+          "consistent weight matching main contour"
+        ]
+      }
+    ],
+    "acceptance_checks": [
+      "readable at 1024px, 64px, and 24px with balanced negative space",
+      "all foreground layers are flat opaque SVG paths with zero svg_material_warnings"
+    ]
+  },
+  "warnings": [],
+  "claims": [
+    "spec-driven reusable cross-platform icon source package",
+    "semantic source layers retained",
+    "rounded preview PNG rendered by @resvg/resvg-js",
+    "unrounded app/source canvas outputs retained separately from preview masking"
+  ]
+}

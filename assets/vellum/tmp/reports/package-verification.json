@@ -1,0 +1,91 @@
+{
+  "status": "ok",
+  "out": "/Volumes/ExternalArchive/Archive/Mac/Item/vellum/assets/vellum",
+  "style_report": "tmp/reports/style-report.json",
+  "reports_dir": "tmp/reports",
+  "target_platforms": [
+    "macOS"
+  ],
+  "canvas": {
+    "width": 1024,
+    "height": 1024
+  },
+  "preview_svg": "vellum.preview.svg",
+  "preview_png": {
+    "width": 1024,
+    "height": 1024,
+    "visible_pixels": 1006147,
+    "visible_bounds": {
+      "min_x": 0,
+      "min_y": 0,
+      "max_x": 1023,
+      "max_y": 1023
+    }
+  },
+  "app_svg": "vellum.svg",
+  "app_png": {
+    "width": 1024,
+    "height": 1024,
+    "visible_pixels": 1048576,
+    "visible_bounds": {
+      "min_x": 0,
+      "min_y": 0,
+      "max_x": 1023,
+      "max_y": 1023
+    }
+  },
+  "generic_assets": {
+    "layers": [
+      "layers/01-background.svg",
+      "layers/02-main-action-outline.svg",
+      "layers/03-main-action-fill.svg",
+      "layers/04-interior-detail.svg",
+      "layers/05-motion-marks.svg"
+    ]
+  },
+  "apple_adapter": null,
+  "generated_files_manifest_validation": {
+    "status": "valid",
+    "files": [
+      "vellum.preview.svg",
+      "vellum.preview.png",
+      "vellum.svg",
+      "vellum.png",
+      "layers/01-background.svg",
+      "layers/02-main-action-outline.svg",
+      "layers/03-main-action-fill.svg",
+      "layers/04-interior-detail.svg",
+      "layers/05-motion-marks.svg",
+      "tmp/README.md",
+      "tmp/reports/style-report.json",
+      "tmp/reports/package-verification.json",
+      "tmp/reports/reference-diff.png",
+      "tmp/reports/reference-overlay.png",
+      "tmp/reports/reference-side-by-side.png",
+      "tmp/reports/visual-review.json"
+    ],
+    "problems": []
+  },
+  "visual_review": {
+    "decision": "accepted",
+    "reviewer": "main_agent_visual_review",
+    "evidence": [
+      "vellum.preview.png",
+      "vellum.png",
+      "layers/01-background.svg",
+      "layers/02-main-action-outline.svg",
+      "layers/03-main-action-fill.svg",
+      "layers/04-interior-detail.svg",
+      "layers/05-motion-marks.svg"
+    ],
+    "notes": "Inspected full-size 1024px rounded preview, unrounded 1024px source canvas, individual flat SVG layers, and downscaled 128px/64px/24px renders across light, Zotero-blue, and dark backgrounds. Silhouette reads immediately as an open two-page Vellum folio with uniform near-black backing contour, single flat warm coral inset fill, clean central spine divider, and evenly spaced upper-left rounded attention capsules. All four foreground SVG layers passed geometry-audit with zero warnings."
+  },
+  "outcome": {
+    "pixel_status": "not_required",
+    "route_status": "generic_assets_ready",
+    "review_required": false
+  },
+  "reference_comparison": null,
+  "warnings": [],
+  "failures": []
+}

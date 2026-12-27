@@ -1,6 +1,6 @@
 [project]
 name = "vellum-zotero"
-version = "2.0.1"
+version = "2.0.2"
 description = "Vellum — Academic PDF bilingual translator add-on for Zotero 10 on Apple Silicon Mac using local Codex and Antigravity CLIs."
 readme = "README.md"
 requires-python = "==3.12.12"
