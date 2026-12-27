@@ -37,7 +37,17 @@ vellum/
 
 ## 开发、测试与构建
 
-环境要求：Apple Silicon Mac、Python `3.12.12`（与内嵌运行时一致）、本地 DocLayout-YOLO 权重 `~/.cache/babeldoc/models/doclayout_yolo_docstructbench_imgsz1024.onnx`。
+环境要求：Apple Silicon Mac、Python `3.12.12`（与内嵌运行时一致）。
+
+### 通用学术版面模型（DocLayout-YOLO）
+
+Vellum 内置开源通用的学术文档版面检测模型 **DocLayout-YOLO（DocStructBench, imgsz=1024, ONNX）**，用于在翻译前识别正文、图表、题注、独立公式与参考文献区域（该权重会自动打包进 `.xpi`，终端用户安装插件后无需额外下载）。
+
+运行 `tools/build.py` 时，构建脚本会按以下顺序自动查找或获取模型，并进行 SHA-256 完整性校验：
+
+1. `--model <path>` 参数或环境变量 `VELLUM_LAYOUT_MODEL`（如需替换为自定义微调的 DocLayout-YOLO ONNX 权重，可加 `--allow-custom-model`）
+2. 本地缓存 `~/.cache/vellum/models/doclayout_yolo_docstructbench_imgsz1024.onnx`（也会自动复用本机已有的 `~/.cache/babeldoc/models/` 缓存）
+3. 若本机尚无缓存，自动从 **Hugging Face**（及 **ModelScope** 镜像）下载至 `~/.cache/vellum/models/`
 
 ```bash
 # 1. 初始化独立虚拟环境（已配置好可跳过）
@@ -48,7 +58,7 @@ uv pip install --python .venv/bin/python \
 # 2. 运行全部单元测试（无需联网）
 .venv/bin/python -B tests/test_vellum.py -v
 
-# 3. 构建自包含 XPI
+# 3. 构建自包含 XPI（首次若无本地模型缓存会自动下载并校验）
 .venv/bin/python -B tools/build.py
 
 # 4. 安装到本机 Zotero 并重启生效

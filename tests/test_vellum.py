@@ -829,13 +829,28 @@ class WorkerTests(unittest.TestCase):
             with self.assertRaises(Problem):
                 save_outputs(orig, trans, Path(tmp), ["dual"], dual_order="bad")
 
+    def test_build_resolve_weights_supports_custom_and_env(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import build as vellum_build
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fake = Path(tmp) / "custom_layout.onnx"
+            fake.write_bytes(b"fake-onnx-weights")
+            with self.assertRaises(RuntimeError):
+                vellum_build.resolve_weights(explicit_path=str(fake), allow_custom_model=False)
+            resolved = vellum_build.resolve_weights(explicit_path=str(fake), allow_custom_model=True)
+            self.assertEqual(resolved, fake.resolve())
+
     @unittest.skipUnless(
         (ROOT / "server/translated/1.5-Winter-YOLO.pdf").exists(),
         "Private archive not bundled",
     )
     def test_archive(self):
+        sys.path.insert(0, str(ROOT / "tools"))
+        import build as vellum_build
+
         folder = ROOT / "server/translated"
-        model = Layout(Path.home() / ".cache/babeldoc/models" / MODEL)
+        model = Layout(vellum_build.resolve_weights(auto_download=False))
         with pdf.open(folder / "1.5-Winter-YOLO.pdf") as doc:
             ended = False
             numbers = []
