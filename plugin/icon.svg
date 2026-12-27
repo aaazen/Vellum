@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="10" y1="6" x2="90" y2="96">
+      <stop offset="0" stop-color="#1E294B"/>
+      <stop offset="0.52" stop-color="#28356D"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="leftWing" gradientUnits="userSpaceOnUse" x1="20" y1="22" x2="54" y2="78">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#E5DED0"/>
+    </linearGradient>
+    <linearGradient id="rightWing" gradientUnits="userSpaceOnUse" x1="80" y1="22" x2="46" y2="78">
+      <stop offset="0" stop-color="#FEF08A"/>
+      <stop offset="0.55" stop-color="#F5B841"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="50" y1="4" x2="50" y2="96">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle badge -->
+  <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#bg)"/>
+  <rect x="4.75" y="4.75" width="90.5" height="90.5" rx="21.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+
+  <!-- Left parchment wing (source folio) -->
+  <path d="M20.5 25.5 C20.5 23.4 22.1 21.8 24.2 21.8 L35.6 21.8 C37.3 21.8 38.8 22.9 39.4 24.6 L50 56.2 L50 78.2 C48.2 78.2 46.7 77.1 46 75.5 L21 27.9 C20.7 27.1 20.5 26.3 20.5 25.5 Z" fill="url(#leftWing)"/>
+
+  <!-- Right gilded wing (translated folio) -->
+  <path d="M79.5 25.5 C79.5 23.4 77.9 21.8 75.8 21.8 L64.4 21.8 C62.7 21.8 61.2 22.9 60.6 24.6 L50 56.2 L50 78.2 C51.8 78.2 53.3 77.1 54 75.5 L79 27.9 C79.3 27.1 79.5 26.3 79.5 25.5 Z" fill="url(#rightWing)"/>
+
+  <!-- Subtle spine fold shadow -->
+  <path d="M50 56.2 L50 78.2 C48.2 78.2 46.7 77.1 46 75.5 L42.5 68.5 Z" fill="#0F172A" fill-opacity="0.22"/>
+
+  <!-- Crisp 4-point spark perched in the V valley -->
+  <path d="M50 18.5 C51 25.6 52.4 27 59.5 28 C52.4 29 51 30.4 50 37.5 C49 30.4 47.6 29 40.5 28 C47.6 27 49 25.6 50 18.5 Z" fill="#FFFBEB"/>
+</svg>

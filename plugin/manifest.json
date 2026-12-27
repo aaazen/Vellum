@@ -1,0 +1,16 @@
+{
+    "manifest_version": 2,
+    "name": "Vellum",
+    "version": "2.0.1",
+    "description": "学术论文精准中译，支持 Codex 与 Antigravity CLI，保留图表、公式、上下标分式与引文超链接。适用于 Apple Silicon Mac。",
+    "author": "Vellum Mac",
+    "icons": { "48": "icon.svg", "96": "icon.svg" },
+    "applications": {
+        "zotero": {
+            "id": "pdf2zh-codex-mac@local.zotero",
+            "update_url": "https://updates.invalid/pdf2zh-codex-mac/updates.json",
+            "strict_min_version": "10.0",
+            "strict_max_version": "10.*"
+        }
+    }
+}

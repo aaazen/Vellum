@@ -1,0 +1,1 @@
+5dfe50cb4a94a7e34f5aabaa7c8453b43125c0ca46f4161751dccb0bc7db0b67  Vellum-Mac-arm64-2.0.1.xpi
